@@ -280,3 +280,20 @@ O script: lê package/version do manifest, calcula o SHA-256 de `out/RED-Garage.
 3. **Enviar + compilar na VM:** `scp` dos arquivos alterados para `~/red-speedometer-build-20261108/` + `ssh ... 'cd ... && python3 build_apk.py'` (aguardar ~60 s e confirmar com `ls -l` + `apksigner verify`).
 4. **Trazer de volta:** `scp ubuntu@redsystems.top:.../out/RED-Garage.apk red-speedometer/out/RED-Garage.apk`.
 5. **Instalar:** `adb install -r` no Poco — ou publicar OTA com `./ota/publish-ota.ps1 -ReleaseNotes '...'`.
+
+---
+
+## 12. Rollback do Garage 2.0 (2026-12-10)
+
+- A branch `garage-2.0` (0.68.0/code 97 e 0.69.0/code 98) foi **apagada**
+  no GitHub e em todas as cópias locais a pedido de Ronald, que não
+  aprovou o novo visual. A `main` nunca foi tocada pela 2.0.
+- Rollback publicado via OTA como **0.67.28, versionCode 99**: código
+  idêntico ao da 0.67.27 estável; só o número subiu porque o OTA só
+  oferece atualização com `versionCode` maior que o instalado.
+- Fonte canônica no PC e diretório de build da VM foram restaurados para
+  o conteúdo exato da `main` antes do build do rollback.
+- Lição: mudança de visual precisa de aprovação no esboço antes de
+  implementar no app, e a palavra final sobre o visual é do Ronald
+  depois de ver no celular.
+- Detalhe em `notas/2026-12-10-rollback-garage-2.0.md`.
