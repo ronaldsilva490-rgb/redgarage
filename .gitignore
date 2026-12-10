@@ -1,0 +1,37 @@
+# Saídas de build e artefatos gerados
+out/
+build/
+*.apk
+*.aab
+*.apks
+
+# Cache e temporários
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Assinatura e segredos — NUNCA entram no repo
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+signing/
+outputs/
+*.env
+
+# Arquivos gerados pelo deploy/server.py (config/tokens em runtime)
+deploy/*.json
+deploy/config/
+
+# IDE e sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

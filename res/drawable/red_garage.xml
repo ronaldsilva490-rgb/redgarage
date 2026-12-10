@@ -1,0 +1,10 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/red_systems_logo" />
+    <item>
+        <vector android:width="768dp" android:height="768dp" android:viewportWidth="768" android:viewportHeight="768">
+            <path android:fillColor="#09090C" android:strokeColor="#FF243D" android:strokeWidth="3" android:pathData="M78,498 Q78,494 86,494 H682 Q690,494 690,502 V574 Q690,582 682,582 H86 Q78,582 78,574 Z" />
+            <path android:fillColor="@android:color/transparent" android:strokeColor="#FF243D" android:strokeWidth="18" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M220,516 H172 Q160,516 160,528 V551 Q160,563 172,563 H219 V541 H198 M244,563 L267,516 L290,563 M254,543 H280 M313,563 V516 H351 Q367,516 367,532 Q367,547 349,547 H313 M338,547 L368,563 M390,563 L413,516 L436,563 M400,543 H426 M502,516 H454 Q442,516 442,528 V551 Q442,563 454,563 H501 V541 H480 M530,516 V563 H583 M532,516 H583 M532,539 H572" />
+            <path android:fillColor="@android:color/transparent" android:strokeColor="#F3F4F7" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M220,516 H172 Q160,516 160,528 V551 Q160,563 172,563 H219 V541 H198 M244,563 L267,516 L290,563 M254,543 H280 M313,563 V516 H351 Q367,516 367,532 Q367,547 349,547 H313 M338,547 L368,563 M390,563 L413,516 L436,563 M400,543 H426 M502,516 H454 Q442,516 442,528 V551 Q442,563 454,563 H501 V541 H480 M530,516 V563 H583 M532,516 H583 M532,539 H572" />
+        </vector>
+    </item>
+</layer-list>

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rpm-palette",
+  "revision": 6,
+  "description": "12 thresholds for six mirrored center-out pairs, warning at the app's 10,000 RPM maximum.",
+  "stops": [
+    { "rpm": 0, "color": "#FFFFFFFF" },
+    { "rpm": 3500, "color": "#FFFFFFFF" },
+    { "rpm": 6000, "color": "#FFFFFFFF" },
+    { "rpm": 6500, "color": "#FFFFFFFF" },
+    { "rpm": 7000, "color": "#FFFFC857" },
+    { "rpm": 7600, "color": "#FFFFC857" },
+    { "rpm": 8200, "color": "#FFFF9500" },
+    { "rpm": 8500, "color": "#FFA20F2B" },
+    { "rpm": 10000, "color": "#FFFF1F3D" }
+  ],
+  "shiftLightThresholds": [9080, 9155, 9229, 9304, 9378, 9453, 9527, 9602, 9676, 9751, 9825, 9900],
+  "shiftCueRpm": 10000,
+  "shiftClearRpm": 9800,
+  "flashPeriodMs": 150
+}

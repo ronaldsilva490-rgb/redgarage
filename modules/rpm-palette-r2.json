@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rpm-palette",
+  "revision": 2,
+  "description": "Competition style sequential 12 LED shift bar with a complete bar before the shift cue.",
+  "stops": [
+    { "rpm": 0, "color": "#FFFFFFFF" },
+    { "rpm": 3500, "color": "#FFFFFFFF" },
+    { "rpm": 6000, "color": "#FF32D74B" },
+    { "rpm": 6500, "color": "#FF32D74B" },
+    { "rpm": 7000, "color": "#FFFFD60A" },
+    { "rpm": 7600, "color": "#FFFFD60A" },
+    { "rpm": 8200, "color": "#FFFF9500" },
+    { "rpm": 8500, "color": "#FFA20F2B" },
+    { "rpm": 10000, "color": "#FFFF1F3D" },
+    { "rpm": 12000, "color": "#FFFF1F3D" }
+  ],
+  "shiftLightThresholds": [6500, 6782, 7064, 7346, 7628, 7910, 8192, 8474, 8756, 9038, 9320, 9600],
+  "shiftCueRpm": 9800,
+  "shiftClearRpm": 9600,
+  "flashPeriodMs": 120
+}

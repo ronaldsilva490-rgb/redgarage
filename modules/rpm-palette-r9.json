@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rpm-palette",
+  "revision": 9,
+  "description": "12 thresholds for six center-out pairs from 8,000 RPM; 500 RPM steps and a pure-red 10,000 RPM cut flash.",
+  "stops": [
+    { "rpm": 0, "color": "#FFFFFFFF" },
+    { "rpm": 3500, "color": "#FFFFFFFF" },
+    { "rpm": 6000, "color": "#FFFFFFFF" },
+    { "rpm": 6500, "color": "#FFFFFFFF" },
+    { "rpm": 7000, "color": "#FFFFC857" },
+    { "rpm": 7600, "color": "#FFFFC857" },
+    { "rpm": 8200, "color": "#FFFF9500" },
+    { "rpm": 8500, "color": "#FFA20F2B" },
+    { "rpm": 10000, "color": "#FFFF1F3D" }
+  ],
+  "shiftLightThresholds": [7999, 8001, 8499, 8501, 8999, 9001, 9499, 9501, 9997, 9998, 9999, 10000],
+  "shiftCueRpm": 10000,
+  "shiftClearRpm": 9800,
+  "flashPeriodMs": 100
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "rpm-palette",
+      "revision": 1,
+      "url": "https://redsystems.top/athlon/modules/rpm-palette-r1.json",
+      "sha256": "03fa89ec663834bb015bd093605751942d62dd57ccc3de50ee890ce1e2f51733"
+    }
+  ]
+}

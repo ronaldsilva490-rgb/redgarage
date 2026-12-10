@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "rpm-palette",
+  "revision": 1,
+  "description": "White to green, yellow, orange, dark red, and RED neon shift palette.",
+  "stops": [
+    { "rpm": 0, "color": "#FFFFFFFF" },
+    { "rpm": 3500, "color": "#FFFFFFFF" },
+    { "rpm": 6000, "color": "#FF32D74B" },
+    { "rpm": 6500, "color": "#FF32D74B" },
+    { "rpm": 7000, "color": "#FFFFD60A" },
+    { "rpm": 7600, "color": "#FFFFD60A" },
+    { "rpm": 8200, "color": "#FFFF9500" },
+    { "rpm": 8500, "color": "#FFA20F2B" },
+    { "rpm": 10000, "color": "#FFFF1F3D" },
+    { "rpm": 12000, "color": "#FFFF1F3D" }
+  ]
+}

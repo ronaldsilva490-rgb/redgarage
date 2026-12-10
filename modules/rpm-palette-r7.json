@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "rpm-palette",
+  "revision": 7,
+  "description": "Center-out 12-threshold bar beginning at 6,500 RPM, with all-red flashing warning just below the 10,000 RPM app limit.",
+  "stops": [
+    { "rpm": 0, "color": "#FFFFFFFF" },
+    { "rpm": 3500, "color": "#FFFFFFFF" },
+    { "rpm": 6000, "color": "#FFFFFFFF" },
+    { "rpm": 6500, "color": "#FFFFFFFF" },
+    { "rpm": 7000, "color": "#FFFFC857" },
+    { "rpm": 7600, "color": "#FFFFC857" },
+    { "rpm": 8200, "color": "#FFFF9500" },
+    { "rpm": 8500, "color": "#FFA20F2B" },
+    { "rpm": 10000, "color": "#FFFF1F3D" }
+  ],
+  "shiftLightThresholds": [6499, 6500, 7150, 7210, 7830, 7890, 8510, 8570, 9190, 9250, 9870, 9930],
+  "shiftCueRpm": 10000,
+  "shiftClearRpm": 9800,
+  "flashPeriodMs": 150
+}

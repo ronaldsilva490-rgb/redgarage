@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "rpm-palette",
+  "revision": 5,
+  "description": "12-threshold compatibility package for the installed Garage parser; first-style sequential warning and a solid red shift flash.",
+  "stops": [
+    { "rpm": 0, "color": "#FFFFFFFF" },
+    { "rpm": 3500, "color": "#FFFFFFFF" },
+    { "rpm": 6000, "color": "#FFFFFFFF" },
+    { "rpm": 6500, "color": "#FFFFFFFF" },
+    { "rpm": 7000, "color": "#FFFFC857" },
+    { "rpm": 7600, "color": "#FFFFC857" },
+    { "rpm": 8200, "color": "#FFFF9500" },
+    { "rpm": 8500, "color": "#FFA20F2B" },
+    { "rpm": 10000, "color": "#FFFF1F3D" },
+    { "rpm": 12000, "color": "#FFFF1F3D" }
+  ],
+  "shiftLightThresholds": [9080, 9145, 9211, 9276, 9342, 9407, 9473, 9538, 9604, 9669, 9735, 9800],
+  "shiftCueRpm": 9800,
+  "shiftClearRpm": 9600,
+  "flashPeriodMs": 150
+}
