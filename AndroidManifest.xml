@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="top.redsystems.garage" android:versionCode="96" android:versionName="0.67.27">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="top.redsystems.garage" android:versionCode="99" android:versionName="0.67.28">
     <uses-sdk android:minSdkVersion="31" android:targetSdkVersion="34" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />

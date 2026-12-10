@@ -4,6 +4,15 @@ Formato: versão (versionCode) — data. O histórico anterior a 0.67.27 foi
 reconstruído a partir das conversas do Codex e dos arquivos; detalhes
 completos em `docs/runbook.md`.
 
+## 0.67.28 (99) — 10/12/2026
+
+- **Rollback do Garage 2.0.** Código idêntico ao da 0.67.27 estável; só o
+  número da versão subiu (o celular estava na 0.69.0, code 98, e o OTA só
+  oferece atualização com `versionCode` maior).
+- Branch `garage-2.0` apagada no GitHub e em todas as cópias locais
+  (0.68.0 e 0.69.0). Detalhe em
+  `notas/2026-12-10-rollback-garage-2.0.md`.
+
 ## 0.67.27 (96) — 12/11/2026
 
 - Versão atual do repositório. Pacote `top.redsystems.garage`, minSdk 31,
